@@ -157,6 +157,9 @@ class PipelineTests(unittest.TestCase):
 
     def test_cli_pipeline_and_bad_arguments_are_clean(self):
         script = Path(__file__).resolve().parents[1] / "cli.py"
+        windows_environment = dict(__import__("os").environ, PYTHONIOENCODING="cp1252")
+        help_result = subprocess.run([sys.executable, script, "--help"], capture_output=True, text=True, env=windows_environment, timeout=30)
+        self.assertEqual(help_result.returncode, 0, help_result.stderr)
         completed = subprocess.run([sys.executable, script, "pipeline", "--input", str(self.source), "--output", str(self.run)], capture_output=True, text=True, timeout=30)
         self.assertEqual(completed.returncode, 0, completed.stderr)
         for arguments in [("pipeline", "--input", str(self.folder / "missing.log"), "--output", str(self.folder / "new")),
