@@ -162,6 +162,8 @@ Generated runs, source archives, slide decks, screenshots and study notes stay o
 
 ## Tests
 
+All **53 tests passed** from a fresh public clone on 14 December 2026. CLI help is also checked with Windows CP1252 output encoding.
+
 ```console
 python -m unittest discover -s tests -v
 ```
@@ -172,7 +174,7 @@ Tests cover real localhost fetching and original incident CLI subprocesses, vect
 
 Anir N T Elhasairi (2309116564, eneerhs), Çınar Sabancı (2409115637, cyh77), Asaad Asaad (2409115584, asaadalabsi), Bashir Alzoubi (2409115364, bashir515). Codex prepared the implementation and documentation at Anir's request, reusing the earlier group code as described above. No teammate implementation or commits are invented. Each member must perform real work, record exactly what they did, and commit from their own account. Contribution templates alone do not meet demonstrated participation.
 
-Publish a public implementation repo with these files, complete genuine contributions, clone it into an empty folder, install dependencies, run all tests and README commands, then submit its URL and the final presentation to Blackboard. The exact current deadline must be confirmed in the assessment. Presentation materials belong outside this repo. The presentation must spend at least 70% on cleaning and about 30% on visualization.
+The repository is public at https://github.com/eneerhs/logsentinel-data-observatory (approved and verified on 14 December 2026). Invitations were sent to cyh77, asaadalabsi and bashir515; acceptance remains their responsibility. Complete genuine contributions, then repeat the clone/test check after any further changes. Blackboard Project 4 was checked directly: **16 December 2026 at 14:20 Istanbul (UTC+3)**, with no late submissions or new attempts after the deadline. Submit the public URL and final PowerPoint once per group. Submission has not been performed by the assistant. Presentation materials belong outside this repo. The presentation must spend at least 70% on cleaning and about 30% on visualization.
 
 ## Limits
 

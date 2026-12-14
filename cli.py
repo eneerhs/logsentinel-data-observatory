@@ -13,7 +13,7 @@ def main(argv=None):
     if argv and argv[0] == "incident":
         from incident_cli import main as incident_main
         return incident_main(argv[1:])
-    parser = argparse.ArgumentParser(description="LogSentinel data observatory: download → clean → SQLite → dashboard. Use 'incident --help' for the retained monitoring CLI.")
+    parser = argparse.ArgumentParser(description="LogSentinel data observatory: download -> clean -> SQLite -> dashboard. Use 'incident --help' for the retained monitoring CLI.")
     commands = parser.add_subparsers(dest="command", required=True)
     command = commands.add_parser("download", help="Download the checksum-verified NASA August log")
     command.add_argument("--output", required=True)
