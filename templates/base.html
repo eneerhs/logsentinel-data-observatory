@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LogSentinel · Data Observatory</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><header><a class="brand" href="/">LogSentinel<span>Data Observatory</span></a><nav aria-label="Main navigation">
+<a href="/" {% if active=='dashboard' %}aria-current="page"{% endif %}>Traffic dashboard</a>
+<a href="/pipeline" {% if active=='pipeline' %}aria-current="page"{% endif %}>Cleaning pipeline</a>
+<a href="/incidents" {% if active=='incidents' %}aria-current="page"{% endif %}>Incident desk</a></nav><span class="local">Local workspace</span></header>
+<main>{% for message in get_flashed_messages() %}<p class="notice" role="status">{{ message }}</p>{% endfor %}{% block content %}{% endblock %}</main>
+<footer>COE203 Project 4 · Programmers <span>Historical traffic patterns. No visitor profiling.</span></footer>{% block scripts %}{% endblock %}</body></html>
